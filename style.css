@@ -298,24 +298,8 @@ footer {
 }
 
 @media (max-width: 600px) {
-    .projects-container {
-        grid-template-columns: 1fr;
-    }
+   body{
+        font-size: 16px;
+   }
 }
 
-@media (max-width: 600px) {
-    .skills-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 600px) {
-    .about-card {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .about-info {
-        width: 100%;
-    }
-}
