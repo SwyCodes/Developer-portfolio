@@ -23,6 +23,7 @@ header > a {
 }
 
 nav{
+    gap: 5%;
     display:flex;
     align-items: center;
     flex-wrap: wrap;
