@@ -26,8 +26,8 @@ nav{
     gap:10%;
     display:flex;
     align-items: center;
-    flex-wrap: nowrap;
-    width:auto;
+    flex-wrap: wrap;
+    width:30%;
     
 }
 
