@@ -1,6 +1,6 @@
 body{
     
-    background-color: #05052F;
+    background-color: #05052f;
     color:white;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     margin:0;
@@ -16,19 +16,18 @@ header{
 }
 
 header > a {
-    color: #A78BFA;
+    color: #a78bfa;
     font-size: 24px;
     text-decoration: none;
     font-weight: bold;
 }
-
+  
 nav{
     gap: 5%;
     display:flex;
     align-items: center;
     flex-wrap: wrap;
     width:30%;
-    
 }
 
 nav a {
@@ -111,6 +110,7 @@ nav a:hover {
     display:flex;
     align-items: flex-start;
     gap: 24px;
+    flex-direction: column;
     background-color: #171D31;
     border: 1px solid #2D3650;
     border-radius: 16px;
@@ -125,6 +125,31 @@ nav a:hover {
     margin-bottom: 16px;
 }
 
+#profile {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 20%;
+    flex-shrink: 0;
+}
+
+.about-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.about-info h4 {
+    margin: 0 0 8px;
+    color: #A78BFA;
+    font-size: 22px;
+}
+
+.about-info p {
+    margin: 0;
+    color: #CBD5E1;
+}
+
+
 #Skills {
     padding: 80px 8px;
     text-align: center;
@@ -133,7 +158,6 @@ nav a:hover {
 #Skills h2 {
     font-size: 32px;
     margin-bottom: 30px;
-    
 }
 
 .skills-container {
@@ -148,7 +172,7 @@ nav a:hover {
     border-radius: 12px;
     padding: 24px;
     text-align: left;
-    transition: transform 0.3s ease, border-color 0.3s easw;
+    transition: transform 0.3s ease, border-color 0.3s ease;
 }
 
 .skill-card h3 {
@@ -262,39 +286,6 @@ footer {
     background-color: #171D31;
     color: #CBD5E1;
     font-size: 14px;
-}
-
-.about-card {
-   display: flex;
-   flex-direction: column;
-   align-items: flex-start;
-   gap: 20px;
-   padding: 25px;
-}
-
-
-#profile {
-    width: 100px;
-    height: 100px;
-    object-fit: cover;
-    border-radius: 20%;
-    flex-shrink: 0;
-}
-
-.about-info {
-    flex: 1;
-    min-width: 0;
-}
-
-.about-info h4 {
-    margin: 0 0 8px;
-    color: #A78BFA;
-    font-size: 22px;
-}
-
-.about-info p {
-    margin: 0;
-    color: #CBD5E1;
 }
 
 @media (max-width: 600px) {
