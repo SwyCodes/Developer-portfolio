@@ -478,12 +478,11 @@ footer {
 
     .Education-items {
         grid-template-columns: 1fr;
-        margin-left: 15px;
-        padding-left: 25px;
+       
     }
 
     .Education-card {
-        padding: 18px;
+       width: 100%;
     }
 
     .skills-container,
@@ -499,23 +498,21 @@ footer {
         font-size: 32px;
     }
 
-    
     .Achievements-items {
         grid-template-columns: 1fr;
-        gap: 18px;
     }
 
     .Achievements-card {
-        padding: 18px;
+        width: 100px;
     }
 
-    
     .Resume-content {
         width: 100%;
         padding: 20px;
     }
 
     #Resume {
+        width: 100%;
         padding: 50px 5%;
     }
 }
