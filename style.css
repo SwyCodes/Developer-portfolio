@@ -476,6 +476,16 @@ footer {
         gap: 12px;
     }
 
+    .Education-items {
+        grid-template-columns: 1fr;
+        margin-left: 15px;
+        padding-left: 25px;
+    }
+
+    .Education-card {
+        padding: 18px;
+    }
+
     .skills-container,
     .projects-container {
         grid-template-columns: 1fr;
@@ -487,5 +497,25 @@ footer {
 
     .hero-content h1 {
         font-size: 32px;
+    }
+
+    
+    .Achievements-items {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .Achievements-card {
+        padding: 18px;
+    }
+
+    
+    .Resume-content {
+        width: 100%;
+        padding: 20px;
+    }
+
+    #Resume {
+        padding: 50px 5%;
     }
 }
